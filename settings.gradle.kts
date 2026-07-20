@@ -11,7 +11,7 @@ pluginManagement {
 dependencyResolutionManagement {
     versionCatalogs {
         create("depends") {
-            library("spigot", "org.spigotmc:spigot-api:1.21.4-R0.1-SNAPSHOT")
+            library("spigot", "org.spigotmc:spigot-api:26.2-R0.1-SNAPSHOT")
             library("placeholderapi", "me.clip:placeholderapi:2.11.6")
             library("nexo", "com.nexomc:nexo:1.16.1")
             library("oraxen", "com.github.oraxen:oraxen:-SNAPSHOT")
