@@ -11,7 +11,7 @@ pluginManagement {
 dependencyResolutionManagement {
     versionCatalogs {
         create("depends") {
-            library("spigot", "org.spigotmc:spigot-api:1.21.4-R0.1-SNAPSHOT")
+            library("spigot", "org.spigotmc:spigot-api:26.2-R0.1-SNAPSHOT")
             library("placeholderapi", "me.clip:placeholderapi:2.11.6")
             library("nexo", "com.nexomc:nexo:1.16.1")
             library("oraxen", "com.github.oraxen:oraxen:-SNAPSHOT")
@@ -48,7 +48,7 @@ dependencyResolutionManagement {
 
             library("lamp-common", "io.github.revxrsal", "lamp.common").versionRef("lamp")
             library("lamp-bukkit", "io.github.revxrsal", "lamp.bukkit").versionRef("lamp")
-            version("lamp", "4.0.0-rc.14")
+            version("lamp", "4.0.0-rc.17")
             bundle("lamp", listOf("lamp-common", "lamp-bukkit"))
         }
     }

@@ -92,7 +92,7 @@ tasks {
 
     runServer {
         javaLauncher.set(serverLauncher)
-        minecraftVersion("26.1.2")
+        minecraftVersion("26.2")
     }
 }
 
@@ -103,7 +103,7 @@ bukkit {
     author = "Skyslycer"
     softDepend = listOf("PlaceholderAPI", "ItemsAdder", "Oraxen", "MythicMobs", "Crucible", "zAuctionHouseV3", "CraftEngine",
         "AuctionGUIPlus", "Nexo", "AxAuctions", "AxTrade", "MMOItems")
-    apiVersion = "1.17"
+    apiVersion = "26.2"
     foliaSupported = true
     permissions {
         register("hmcwraps.admin") {

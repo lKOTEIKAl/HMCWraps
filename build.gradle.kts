@@ -1,6 +1,6 @@
 allprojects {
     group = "de.skyslycer"
-    version = "1.8.2"
+    version = "1.8.2-mc26.2"
 
     repositories {
         mavenCentral()
